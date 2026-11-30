@@ -153,8 +153,8 @@ export default function Footer() {
               </div>
               <div className="flex items-center space-x-2.5">
                 <Mail className="w-4 h-4 text-[#0084C7] shrink-0" />
-                <a href="mailto:mail@jessica-meyer-malermeisterin.de" className="hover:text-[#0084C7] transition-colors break-all py-0.5">
-                  mail@jessica-meyer-malermeisterin.de
+                <a href="mailto:mail@malermeisterin-meyer.de" className="hover:text-[#0084C7] transition-colors break-all py-0.5">
+                  mail@malermeisterin-meyer.de
                 </a>
               </div>
             </div>

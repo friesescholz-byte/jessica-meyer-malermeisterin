@@ -138,10 +138,10 @@ export default function LeadFunnel() {
                     E-Mail
                   </span>
                   <a 
-                    href="mailto:mail@jessica-meyer-malermeisterin.de" 
+                    href="mailto:mail@malermeisterin-meyer.de" 
                     className="text-sm sm:text-base font-headline font-bold text-[#171815] hover:text-[#0084C7] transition-colors block mt-0.5 break-all"
                   >
-                    mail@jessica-meyer-malermeisterin.de
+                    mail@malermeisterin-meyer.de
                   </a>
                   <span className="text-xs text-slate-400 block mt-0.5">
                     Direkte schriftliche Rückmeldung
