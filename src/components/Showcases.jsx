@@ -259,8 +259,8 @@ export default function Showcases() {
           })}
         </div>
 
-        {/* DESKTOP/TABLET-ANSICHT (>= md): Klassisches 2-Spalten-Raster mit Wellen-Kacheln */}
-        <div className="hidden md:grid md:grid-cols-2 gap-8 lg:gap-10 items-stretch">
+        {/* DESKTOP/TABLET-ANSICHT (>= md): Auf iPad sauberes Top-Foto-Raster, ab lg volle Hintergrund-Überlagerung */}
+        <div className="hidden md:grid md:grid-cols-2 gap-6 lg:gap-10 items-stretch">
           {showcases.map((item, idx) => (
             <motion.div
               key={item.id}
@@ -273,11 +273,22 @@ export default function Showcases() {
             >
               {/* Die eigentliche Kachel: Oben sauber abgerundet, unten durch clipPath physisch an der Welle abgeschnitten */}
               <div 
-                className="relative flex-1 flex flex-col rounded-t-3xl overflow-hidden min-h-[460px] bg-white"
+                className="relative flex-1 flex flex-col rounded-t-3xl overflow-hidden lg:min-h-[460px] bg-white"
                 style={{ clipPath: 'url(#cardWaveClip)' }}
               >
-                {/* 1. Desktop/Tablet Hintergrundbild */}
-                <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+                {/* 0. iPad/Tablet-Ansicht (< lg): Klares Foto oben, kein Text über dem Bild */}
+                <div className="lg:hidden relative w-full h-48 overflow-hidden shrink-0">
+                  <img 
+                    src={item.image} 
+                    alt={item.title} 
+                    className="w-full h-full object-cover object-center saturate-[1.15] contrast-[1.04]" 
+                    loading="lazy"
+                  />
+                  <div className="absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-white via-white/50 to-transparent" />
+                </div>
+
+                {/* 1. Desktop Hintergrundbild (ab lg): Satte, echte Farben rechts */}
+                <div className="hidden lg:block absolute inset-0 z-0 overflow-hidden pointer-events-none">
                   <img 
                     src={item.image} 
                     alt={item.title} 
@@ -288,15 +299,15 @@ export default function Showcases() {
                   <div className="absolute top-0 left-0 right-0 h-28 bg-gradient-to-b from-white via-white/70 to-transparent" />
                   
                   {/* Lesbarkeits-Schleier links */}
-                  <div className="absolute inset-y-0 left-0 w-[65%] md:w-[60%] bg-gradient-to-r from-white via-white/95 to-transparent" />
+                  <div className="absolute inset-y-0 left-0 w-[68%] xl:w-[60%] bg-gradient-to-r from-white via-white/95 to-transparent" />
                 </div>
 
                 {/* 2. Inhalt: Headline, Text, Haken & Button direkt unter dem Text */}
-                <div className="relative z-10 flex-1 p-7 md:p-8 pb-16 flex flex-col justify-start">
+                <div className="relative z-10 flex-1 px-6 pt-2 pb-14 lg:p-8 lg:pb-16 flex flex-col justify-start">
                   
                   <div className="max-w-xl">
                     {/* Headline mit voller Unterlängen-Freiheit */}
-                    <h3 className="font-headline text-2xl lg:text-[1.65rem] font-bold text-[#171815] mb-3 leading-[1.25] pb-0.5">
+                    <h3 className="font-headline text-xl lg:text-[1.65rem] font-bold text-[#171815] mb-2.5 lg:mb-3 leading-[1.25] pb-0.5">
                       {item.title}
                     </h3>
 

@@ -171,7 +171,7 @@ export default function RoomDesigner() {
 
           {/* Rechte Spalte (5 Spalten): Brillux Tablet mit echtem SF 3D-Tilt & schwebendem Logo oben rechts */}
           <motion.div 
-            className="lg:col-span-5 relative"
+            className="lg:col-span-5 relative max-w-xl mx-auto lg:max-w-none w-full"
             initial={{ opacity: 0, scale: 0.96 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}

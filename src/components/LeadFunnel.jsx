@@ -174,7 +174,7 @@ export default function LeadFunnel() {
           </div>
 
           {/* Rechte Spalte: Das saubere, moderne, extrem einfache Formular mit Cloudflare Turnstile */}
-          <div className="lg:col-span-7">
+          <div className="lg:col-span-7 max-w-2xl mx-auto lg:max-w-none w-full">
             <div className="bg-white rounded-2xl sm:rounded-3xl border border-slate-200/90 shadow-[0_16px_50px_rgba(0,0,0,0.04)] p-5 sm:p-8 md:p-12 relative">
               
               {submitted ? (

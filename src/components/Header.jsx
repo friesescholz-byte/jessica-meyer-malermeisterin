@@ -40,21 +40,21 @@ export default function Header() {
     }`}>
       <div className="max-w-[1560px] 2xl:max-w-[1720px] mx-auto px-4 sm:px-8 lg:px-14 xl:px-20 flex items-center justify-between">
         
-        {/* Brand Logo: Meisterin-Logo mit feiner Skalierung auf Mobile & Desktop */}
-        <a href="#" className="flex items-center group py-0.5" aria-label="Jessica Meyer Malermeisterin Startseite">
+        {/* Brand Logo: Meisterin-Logo mit feiner Skalierung auf Mobile, iPad & Desktop */}
+        <a href="#" className="flex items-center group py-0.5 shrink-0" aria-label="Jessica Meyer Malermeisterin Startseite">
           <img 
             src="/Logo_Jessica_Meyer_cropped.webp" 
             alt="Jessica Meyer Malermeisterin" 
             className={`w-auto object-contain transition-all duration-300 group-hover:scale-[1.02] ${
               scrolled 
-                ? 'h-10 sm:h-12 md:h-13' 
-                : 'h-12 sm:h-16 md:h-20 lg:h-22'
+                ? 'h-10 sm:h-11 md:h-12 lg:h-11 xl:h-13' 
+                : 'h-12 sm:h-14 md:h-16 lg:h-14 xl:h-20'
             }`}
           />
         </a>
 
-        {/* Desktop Navigation: Glasklar & hochkontrastreich lesbar */}
-        <nav className="hidden lg:flex items-center space-x-7 xl:space-x-8 text-[14.5px] font-semibold text-[#171815]">
+        {/* Desktop Navigation: Glasklar & hochkontrastreich lesbar, kein Umbruch auf iPad Landscape (1024px) */}
+        <nav className="hidden lg:flex items-center space-x-4 xl:space-x-7 2xl:space-x-8 text-[13px] xl:text-[14.5px] font-semibold text-[#171815] whitespace-nowrap">
           <a href="#fugenlose-baeder" className="hover:text-[#0084C7] transition-colors py-1">
             Fugenlose Bäder
           </a>
@@ -65,7 +65,7 @@ export default function Header() {
             Wand &amp; Boden
           </a>
           <a href="#farbdesigner" className="inline-flex items-center space-x-1.5 text-[#0084C7] hover:text-blue-900 font-bold transition-colors py-1">
-            <Palette className="w-3.5 h-3.5" />
+            <Palette className="w-3.5 h-3.5 shrink-0" />
             <span>Raumplaner</span>
           </a>
           <a href="#ueber-mich" className="hover:text-[#0084C7] transition-colors py-1">
@@ -76,26 +76,26 @@ export default function Header() {
           </a>
         </nav>
 
-        {/* Right Action Cluster: Telefonnummer + Schicker Hero-Button im kompakten Header-Format */}
-        <div className="hidden sm:flex items-center space-x-3 md:space-x-5">
+        {/* Right Action Cluster: Telefonnummer + Button (auf iPad neben Hamburger, ab lg komplett) */}
+        <div className="hidden sm:flex items-center space-x-3 md:space-x-4 lg:space-x-3 xl:space-x-5 shrink-0">
           <a 
             href="tel:015129585277" 
-            className="flex items-center space-x-2 text-[14px] font-semibold text-[#171815] hover:text-[#0084C7] transition-colors px-2 py-1.5 rounded-lg"
+            className="flex items-center space-x-1.5 xl:space-x-2 text-[13px] xl:text-[14px] font-semibold text-[#171815] hover:text-[#0084C7] transition-colors px-2 py-1.5 rounded-lg whitespace-nowrap"
           >
-            <Phone className="w-4 h-4 text-[#0084C7]" strokeWidth={2.2} />
+            <Phone className="w-4 h-4 text-[#0084C7] shrink-0" strokeWidth={2.2} />
             <span>01512 9585277</span>
           </a>
 
-          <PainterButton href="#kontakt" size="sm">
+          <PainterButton href="#kontakt" size="sm" className="whitespace-nowrap">
             Projekt anfragen
           </PainterButton>
         </div>
 
-        {/* Mobile Header Right (Phone + Menu) */}
-        <div className="lg:hidden flex items-center space-x-1">
+        {/* Mobile/Tablet Header Right (Phone nur < sm, Menü-Button < lg) */}
+        <div className="lg:hidden flex items-center space-x-1 shrink-0">
           <a 
             href="tel:015129585277" 
-            className="w-10 h-10 flex items-center justify-center text-[#171815] hover:bg-slate-100 rounded-full transition-colors"
+            className="sm:hidden w-10 h-10 flex items-center justify-center text-[#171815] hover:bg-slate-100 rounded-full transition-colors"
             aria-label="Telefonisch anrufen: 01512 9585277"
           >
             <Phone className="w-5 h-5 text-[#0084C7]" strokeWidth={2.2} />

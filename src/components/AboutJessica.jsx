@@ -13,7 +13,7 @@ export default function AboutJessica() {
           
           {/* Linke Seite (Desktop) / Unten (Mobil): Authentische Bildbühne mit 3 echten Fotos von Jessica */}
           <motion.div 
-            className="lg:col-span-6 relative order-2 lg:order-1"
+            className="lg:col-span-6 relative order-2 lg:order-1 max-w-xl mx-auto lg:max-w-none w-full"
             initial={{ opacity: 0, scale: 0.98 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
