@@ -113,14 +113,14 @@ export default function Header() {
       {/* Mobile Drawer mit sanfter Animation & Backdrop */}
       <AnimatePresence>
         {mobileMenuOpen && (
-          <div className="lg:hidden fixed inset-x-0 top-full h-[calc(100vh-100%)] z-50">
+          <div className="lg:hidden fixed inset-x-0 top-full h-[calc(100dvh-100%)] z-50">
             {/* Abgedunkelter Hintergrund */}
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={() => setMobileMenuOpen(false)}
-              className="fixed inset-0 bg-slate-950/40 backdrop-blur-xs top-[60px]"
+              className="fixed inset-0 bg-slate-950/40 backdrop-blur-xs -z-10"
             />
 
             {/* Menükarte */}
@@ -129,7 +129,7 @@ export default function Header() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -12 }}
               transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
-              className="relative bg-white border-b border-slate-200 px-6 py-6 shadow-2xl max-h-[82vh] overflow-y-auto space-y-5"
+              className="relative bg-white border-b border-slate-200 px-5 sm:px-6 pt-4 pb-[calc(1.5rem+env(safe-area-inset-bottom))] shadow-2xl max-h-[82dvh] overflow-y-auto space-y-5"
             >
               {/* Navigation Items */}
               <nav className="flex flex-col space-y-1 text-base font-semibold text-[#171815]">

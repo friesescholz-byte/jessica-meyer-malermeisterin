@@ -25,7 +25,7 @@ export default function TurnstileWidget({ onToken, onExpired, theme = "light", c
               if (onExpired) onExpired();
             },
             theme: theme,
-            size: "normal",
+            size: "flexible",
           });
           if (interval) clearInterval(interval);
         } catch (e) {
@@ -56,8 +56,8 @@ export default function TurnstileWidget({ onToken, onExpired, theme = "light", c
   }, [theme]);
 
   return (
-    <div className={`turnstile-wrapper my-3 ${className}`}>
-      <div ref={containerRef} className="cf-turnstile-container min-h-[65px] flex items-center" />
+    <div className={`turnstile-wrapper my-3 w-full max-w-full overflow-hidden ${className}`}>
+      <div ref={containerRef} className="cf-turnstile-container min-h-[65px] w-full flex items-center" />
     </div>
   );
 }

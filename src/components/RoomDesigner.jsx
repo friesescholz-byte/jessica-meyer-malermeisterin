@@ -64,7 +64,7 @@ export default function RoomDesigner() {
   };
 
   return (
-    <section id="farbdesigner" className="relative pt-24 pb-28 sm:pt-32 sm:pb-36 lg:pt-36 lg:pb-40 bg-gradient-to-br from-[#0084C7] via-[#026DAA] to-[#0A2542] text-white overflow-hidden">
+    <section id="farbdesigner" className="scroll-mt-16 relative pt-20 pb-24 sm:pt-32 sm:pb-36 lg:pt-36 lg:pb-40 bg-gradient-to-br from-[#0084C7] via-[#026DAA] to-[#0A2542] text-white overflow-hidden">
       
       {/* 1. Organischer Farbübergang OBEN: Aus dem warmen #FAF8F5 von Showcases nahtlos ins kräftige Blau */}
       <div className="absolute top-0 left-0 right-0 w-full overflow-hidden leading-none pointer-events-none z-20">

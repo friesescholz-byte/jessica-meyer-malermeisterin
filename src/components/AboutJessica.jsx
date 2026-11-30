@@ -6,7 +6,7 @@ const ease = [0.22, 1, 0.36, 1];
 
 export default function AboutJessica() {
   return (
-    <section id="ueber-mich" className="py-24 md:py-36 bg-[#FFFFFF] relative overflow-hidden">
+    <section id="ueber-mich" className="scroll-mt-20 py-16 sm:py-24 md:py-36 bg-[#FFFFFF] relative overflow-hidden">
       <div className="max-w-[1560px] 2xl:max-w-[1720px] mx-auto px-4 sm:px-8 lg:px-14 xl:px-20">
         
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 xl:gap-20 items-center">

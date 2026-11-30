@@ -25,7 +25,7 @@ const problemPoints = [
 export default function ProblemSection() {
   return (
     <section 
-      className="relative pt-12 pb-20 sm:pt-16 sm:pb-28 lg:pt-20 lg:pb-32 bg-fixed bg-center bg-cover overflow-hidden"
+      className="relative pt-12 pb-20 sm:pt-16 sm:pb-28 lg:pt-20 lg:pb-32 bg-scroll md:bg-fixed bg-center bg-cover overflow-hidden"
       style={{
         backgroundImage: `url('https://pub-b33108412309406a9a941ddc51e9a5b9.r2.dev/Jessica%20Meyer%20Malermeisterin/hintergrund-mikrozement-architektur.webp')`
       }}
@@ -121,7 +121,7 @@ export default function ProblemSection() {
         </div>
 
         {/* Kurze, vertrauensbildende Abschlusszeile */}
-        <div className="mt-8 sm:mt-10 flex flex-wrap items-center justify-center gap-4 sm:gap-10 text-xs sm:text-sm font-medium text-slate-700">
+        <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row sm:flex-wrap items-start sm:items-center justify-center gap-3 sm:gap-10 text-xs sm:text-sm font-medium text-slate-700">
           <div className="flex items-center space-x-2">
             <CheckCircle className="w-4 h-4 text-[#10B981] shrink-0" strokeWidth={2.2} />
             <span>Persönliche Betreuung von Anfang bis Ende</span>

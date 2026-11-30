@@ -67,15 +67,15 @@ function PromiseCard({ item }) {
 
   return (
     <div 
-      className="flex flex-col justify-start group cursor-default pt-2"
+      className="flex flex-col justify-start group cursor-default p-4.5 sm:p-0 sm:pt-2 rounded-2xl sm:rounded-none bg-[#FBF9F5]/80 sm:bg-transparent border border-[#EBE6DD]/80 sm:border-0"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
     >
       {/* Cooler animierter Maus-Over Balken */}
-      <div className="w-full h-[4px] bg-slate-100 rounded-full overflow-hidden relative mb-6">
+      <div className="w-full h-[4px] bg-slate-200/70 sm:bg-slate-100 rounded-full overflow-hidden relative mb-4 sm:mb-6">
         {/* Ruhezustand: Stilvoller 48px Akzent-Balken */}
         <div 
-          className="absolute inset-y-0 left-0 w-12 rounded-full opacity-60"
+          className="absolute inset-y-0 left-0 w-12 rounded-full opacity-75 sm:opacity-60"
           style={{ backgroundColor: item.color }}
         />
         {/* Animierte Ausdehnung bei Maus-Over über die volle Breite */}
@@ -85,7 +85,7 @@ function PromiseCard({ item }) {
           initial={false}
           animate={{
             width: isHovered ? '100%' : '48px',
-            opacity: isHovered ? 1 : 0.6
+            opacity: isHovered ? 1 : 0.65
           }}
           transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
         />
@@ -93,14 +93,14 @@ function PromiseCard({ item }) {
 
       {/* Headline: Direkt unter dem animierten Balken */}
       <h3 
-        className="font-headline font-bold text-xl sm:text-2xl lg:text-[1.55rem] text-[#171815] leading-[1.25] mb-3 transition-colors duration-300"
+        className="font-headline font-bold text-lg sm:text-2xl lg:text-[1.55rem] text-[#171815] leading-[1.25] mb-2 sm:mb-3 transition-colors duration-300"
         style={{ color: isHovered ? item.color : '#171815' }}
       >
         {item.title}
       </h3>
 
       {/* Fließtext: Klar, sauber & leicht lesbar */}
-      <p className="text-slate-600 text-[15px] sm:text-[16px] leading-relaxed font-normal">
+      <p className="text-slate-600 text-sm sm:text-[16px] leading-relaxed font-normal">
         {item.desc}
       </p>
     </div>
@@ -119,7 +119,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative pt-28 pb-8 sm:pt-36 md:pt-44 lg:pt-48 md:pb-16 bg-[#FFFFFF] overflow-hidden">
+    <section className="relative pt-24 pb-6 sm:pt-36 md:pt-44 lg:pt-48 md:pb-16 bg-[#FFFFFF] overflow-hidden">
       
       {/* Schlichtes, dezentes Handwerks-Muster im Hintergrund mit den 4 Markenfarben (hauchzart getönt) */}
       <div className="absolute inset-0 pointer-events-none select-none overflow-hidden">
@@ -241,7 +241,7 @@ export default function Hero() {
         </div>
 
         {/* Architektonischer Fotobühnen-Bereich: Großzügiger Abstand nach oben verhindert jegliche Überlappung */}
-        <div className="relative mt-20 sm:mt-24 md:mt-32 lg:mt-36">
+        <div className="relative mt-28 sm:mt-28 md:mt-32 lg:mt-36">
           
           {/* Jessica Meyer Freisteller mit dem bunten Farb-Element halb hinter ihr */}
           <div className="absolute -top-24 sm:-top-32 md:-top-36 lg:-top-40 right-2 sm:right-8 lg:right-12 z-0 pointer-events-none select-none">

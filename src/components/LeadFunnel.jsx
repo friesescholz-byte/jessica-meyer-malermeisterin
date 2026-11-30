@@ -71,7 +71,7 @@ export default function LeadFunnel() {
   };
 
   return (
-    <section id="kontakt" className="py-24 md:py-36 bg-[#FBF9F5] border-t border-[#EBE6DD] relative overflow-hidden">
+    <section id="kontakt" className="scroll-mt-20 py-16 sm:py-24 md:py-36 bg-[#FBF9F5] border-t border-[#EBE6DD] relative overflow-hidden">
       
       {/* Sanfter architektonischer Lichtakzent */}
       <div className="absolute top-1/3 -right-36 w-96 h-96 bg-[#0084C7]/3 rounded-full blur-3xl pointer-events-none" />

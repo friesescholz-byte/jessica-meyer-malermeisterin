@@ -44,7 +44,7 @@ export default function Process() {
   return (
     <section 
       id="ablauf" 
-      className="relative py-24 md:py-36 bg-fixed bg-center bg-cover overflow-hidden"
+      className="scroll-mt-20 relative py-16 sm:py-24 md:py-36 bg-scroll md:bg-fixed bg-center bg-cover overflow-hidden"
       style={{
         backgroundImage: `url('/jessica-meyer-van-baustelle-hintergrund.webp')`
       }}
@@ -82,13 +82,13 @@ export default function Process() {
         </div>
 
         {/* 4 Process Cards mit 3D-Tilt Icon Mouse-Over */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-7 lg:gap-8 items-stretch">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-7 lg:gap-8 items-stretch">
           {steps.map((step, idx) => {
             const Icon = step.icon;
             return (
               <motion.div
                 key={idx}
-                className="bg-white/95 backdrop-blur-md p-6 sm:p-8 md:p-9 rounded-2xl md:rounded-3xl border border-slate-200/90 flex flex-col justify-between shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_45px_rgba(0,0,0,0.12)] transition-all duration-400 hover:-translate-y-2 relative group overflow-hidden cursor-default"
+                className="bg-white/95 backdrop-blur-md p-5 sm:p-8 md:p-9 rounded-2xl md:rounded-3xl border border-slate-200/90 flex flex-col justify-between shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_45px_rgba(0,0,0,0.12)] transition-all duration-400 hover:-translate-y-2 relative group overflow-hidden cursor-default"
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -102,7 +102,7 @@ export default function Process() {
                 />
 
                 <div>
-                  <div className="flex items-center justify-between mb-8">
+                  <div className="flex items-center justify-between mb-4 sm:mb-8">
                     {/* Schritt-Nummer */}
                     <span 
                       className="font-headline font-extrabold text-3xl sm:text-4xl tracking-tight transition-transform duration-300 group-hover:scale-105"

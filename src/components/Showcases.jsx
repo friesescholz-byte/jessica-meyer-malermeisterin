@@ -136,7 +136,8 @@ export default function Showcases() {
           {showcases.map((item, idx) => (
             <motion.div
               key={item.id}
-              className="relative group transition-all duration-400 hover:-translate-y-1.5 flex flex-col justify-between cursor-default filter drop-shadow-[0_8px_24px_rgba(0,0,0,0.04)] hover:drop-shadow-[0_16px_36px_rgba(0,0,0,0.08)]"
+              id={item.id}
+              className="scroll-mt-24 relative group transition-all duration-400 hover:-translate-y-1.5 flex flex-col justify-between cursor-default filter drop-shadow-[0_8px_24px_rgba(0,0,0,0.04)] hover:drop-shadow-[0_16px_36px_rgba(0,0,0,0.08)]"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -144,26 +145,37 @@ export default function Showcases() {
             >
               {/* Die eigentliche Kachel: Oben sauber abgerundet, unten durch clipPath physisch an der Welle abgeschnitten */}
               <div 
-                className="relative flex-1 flex flex-col rounded-t-3xl overflow-hidden min-h-[440px] sm:min-h-[460px] bg-white"
+                className="relative flex-1 flex flex-col rounded-t-3xl overflow-hidden sm:min-h-[460px] bg-white"
                 style={{ clipPath: 'url(#cardWaveClip)' }}
               >
-                {/* 1. Hintergrundbild: Satte, echte Farben – auf der rechten Bildseite voll sichtbar & brillant */}
-                <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+                {/* 0. Mobile-only Bildbühne oben: Volles, klares Foto ohne Text-Überlagerung */}
+                <div className="sm:hidden relative w-full h-48 overflow-hidden shrink-0">
+                  <img 
+                    src={item.image} 
+                    alt={item.title} 
+                    className="w-full h-full object-cover object-center saturate-[1.15] contrast-[1.04]" 
+                    loading="lazy"
+                  />
+                  <div className="absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-white via-white/50 to-transparent" />
+                </div>
+
+                {/* 1. Desktop/Tablet Hintergrundbild: Satte, echte Farben – auf der rechten Bildseite voll sichtbar & brillant */}
+                <div className="hidden sm:block absolute inset-0 z-0 overflow-hidden pointer-events-none">
                   <img 
                     src={item.image} 
                     alt={item.title} 
                     className={`w-full h-full object-cover ${item.objectPosition || 'object-right'} saturate-[1.2] contrast-[1.05] brightness-[1.02] opacity-100 group-hover:scale-105 transition-all duration-700 ease-out`} 
                     loading="lazy"
                   />
-                  {/* Sanfter Weißverlauf oben: Oben weicher Übergang ("oben auch so ein weißen farbübergang haben") */}
+                  {/* Sanfter Weißverlauf oben */}
                   <div className="absolute top-0 left-0 right-0 h-28 bg-gradient-to-b from-white via-white/70 to-transparent" />
                   
-                  {/* Lesbarkeits-Schleier links: Schützt nur den Textbereich links, lässt das Foto rechts glasklar & farbintensiv */}
+                  {/* Lesbarkeits-Schleier links */}
                   <div className="absolute inset-y-0 left-0 w-full sm:w-[65%] md:w-[60%] bg-gradient-to-r from-white via-white/95 to-transparent" />
                 </div>
 
                 {/* 2. Inhalt: Headline, Text, Haken & Button direkt unter dem Text */}
-                <div className="relative z-10 flex-1 p-5 sm:p-7 md:p-8 pb-16 flex flex-col justify-start">
+                <div className="relative z-10 flex-1 px-5 pt-2 pb-14 sm:p-7 md:p-8 sm:pb-16 flex flex-col justify-start">
                   
                   <div className="max-w-xl">
                     {/* Headline mit voller Unterlängen-Freiheit */}
