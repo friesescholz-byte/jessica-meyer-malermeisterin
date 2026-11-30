@@ -119,13 +119,26 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative pt-24 pb-6 sm:pt-36 md:pt-44 lg:pt-48 md:pb-16 bg-[#FFFFFF] overflow-hidden">
+    <section className="relative pt-24 pb-6 sm:pt-36 md:pt-44 lg:pt-48 md:pb-16 bg-[#FDFCFA] overflow-hidden">
       
-      {/* Schlichtes, dezentes Handwerks-Muster im Hintergrund mit den 4 Markenfarben (hauchzart getönt) */}
+      {/* Schlichtes, dezentes Handwerks-Muster & hauchzarte Markenfarben im Hintergrund */}
       <div className="absolute inset-0 pointer-events-none select-none overflow-hidden">
+        {/* Hauchzarte, harmonische Farblasuren passend zu den 4 Markenfarben */}
+        <div 
+          className="absolute inset-0"
+          style={{
+            background: `
+              radial-gradient(ellipse 60% 45% at 12% 14%, rgba(0, 132, 199, 0.09), transparent 70%),
+              radial-gradient(ellipse 55% 45% at 88% 18%, rgba(225, 29, 72, 0.07), transparent 70%),
+              radial-gradient(ellipse 50% 45% at 32% 48%, rgba(16, 185, 129, 0.07), transparent 70%),
+              radial-gradient(ellipse 55% 45% at 75% 44%, rgba(245, 158, 11, 0.08), transparent 70%)
+            `
+          }}
+        />
+
         {/* Feines architektonisches Raster mit Handwerks-Kreuzen in den 4 Markenfarben */}
         <svg 
-          className="absolute inset-0 w-full h-full opacity-[0.24]" 
+          className="absolute inset-0 w-full h-full opacity-[0.26]" 
           xmlns="http://www.w3.org/2000/svg"
         >
           <defs>
@@ -158,10 +171,8 @@ export default function Hero() {
           />
         </svg>
 
-        {/* Hauchzarter 4-Farben-Lichtschein im Hintergrund für organische Raumtiefe */}
-        <div 
-          className="absolute -top-28 left-1/2 -translate-x-1/2 w-full max-w-6xl h-[400px] bg-gradient-to-r from-[#0084C7]/3.5 via-[#10B981]/3 via-[#F59E0B]/3 to-[#E11D48]/3.5 blur-3xl pointer-events-none rounded-full" 
-        />
+        {/* Weicher Auslauf nach Weiß ganz unten für den nahtlosen Übergang */}
+        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-[#FFFFFF] to-transparent" />
       </div>
 
       <div className="relative max-w-[1560px] 2xl:max-w-[1720px] mx-auto px-4 sm:px-8 lg:px-14 xl:px-20">

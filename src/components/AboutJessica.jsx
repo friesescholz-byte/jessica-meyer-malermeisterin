@@ -11,9 +11,9 @@ export default function AboutJessica() {
         
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 xl:gap-20 items-center">
           
-          {/* Linke Seite: Authentische Bildbühne mit 3 echten Fotos von Jessica bei der Arbeit */}
+          {/* Linke Seite (Desktop) / Unten (Mobil): Authentische Bildbühne mit 3 echten Fotos von Jessica */}
           <motion.div 
-            className="lg:col-span-6 relative"
+            className="lg:col-span-6 relative order-2 lg:order-1"
             initial={{ opacity: 0, scale: 0.98 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
@@ -51,7 +51,7 @@ export default function AboutJessica() {
                     src="/Malermeisterin_Jessica_Meyer_04.webp" 
                     alt="Malermeisterin Jessica Meyer streicht Decke und Wand mit Farbrolle" 
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
-                    loading="lazy" 
+                    loading="lazy"
                   />
                 </div>
 
@@ -61,7 +61,7 @@ export default function AboutJessica() {
                     src="/Malermeisterin_Jessica_Meyer_05.webp" 
                     alt="Malermeisterin Jessica Meyer bringt exklusive Designtapete an" 
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
-                    loading="lazy" 
+                    loading="lazy"
                   />
                 </div>
 
@@ -70,9 +70,9 @@ export default function AboutJessica() {
             </div>
           </motion.div>
 
-          {/* Story & Philosophy Content (6 Spalten) */}
+          {/* Story & Philosophy Content (6 Spalten – Mobil zuerst!) */}
           <motion.div 
-            className="lg:col-span-6 flex flex-col items-start"
+            className="lg:col-span-6 flex flex-col items-start order-1 lg:order-2"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
