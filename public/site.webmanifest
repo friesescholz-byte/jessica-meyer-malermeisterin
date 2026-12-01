@@ -1,0 +1,21 @@
+{
+  "name": "Jessica Meyer · Malermeisterin",
+  "short_name": "Malermeisterin Meyer",
+  "description": "Malermeisterbetrieb in Raddestorf, Petershagen & Minden für fugenlose Bäder, Airless-Technik & Raumgestaltung.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.png",
+      "sizes": "500x500",
+      "type": "image/png"
+    }
+  ]
+}

@@ -302,6 +302,7 @@ export default function Hero() {
                 <img 
                   src={slides[currentIndex].url} 
                   alt={slides[currentIndex].alt} 
+                  fetchPriority="high"
                   className="w-full h-full object-cover object-center"
                 />
               </motion.div>

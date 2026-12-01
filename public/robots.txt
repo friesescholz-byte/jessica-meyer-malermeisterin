@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# AI & Search Engines (GEO)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://malermeisterin-meyer.de/sitemap.xml
